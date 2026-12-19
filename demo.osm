@@ -1,9 +1,27 @@
-<osm version="0.6">
-<node id="-1" lat="55" lon="37"/>
+<osm version="0.6" generator="RailBuilderDemo">
+<node id="-1" lat="55" lon="37"><tag k="ele" v="135"/></node>
 <node id="-2" lat="55.005" lon="37.025"/>
 <node id="-3" lat="55.018" lon="37.04"/>
-<node id="-4" lat="55.018" lon="37.067"/>
+<node id="-4" lat="55.018" lon="37.067"><tag k="ele" v="155"/><tag k="railway" v="station"/><tag k="name" v="Северная"/></node>
 <node id="-5" lat="55.009" lon="37.09"/>
 <node id="-6" lat="55.01" lon="37.11"/>
 <way id="-7"><nd ref="-1"/><nd ref="-2"/><nd ref="-3"/><nd ref="-4"/><nd ref="-5"/><nd ref="-6"/><tag k="railway" v="rail"/></way>
+<node id="7" lat="55.01835" lon="37.045"/>
+<node id="8" lat="55.0184" lon="37.049"/>
+<node id="9" lat="55.0174" lon="37.066"/>
+<node id="10" lat="55.0174" lon="37.068"/>
+<node id="11" lat="55.016" lon="37.065"/>
+<node id="12" lat="55.016" lon="37.067"/>
+<node id="13" lat="55.017" lon="37.067"/>
+<node id="14" lat="55.017" lon="37.065"/>
+<node id="15" lat="55.007" lon="37.08"/>
+<node id="16" lat="55.004" lon="37.05"/>
+<node id="17" lat="55.012" lon="37.05"/>
+<node id="18" lat="55.012" lon="37.062"/>
+<node id="19" lat="55.004" lon="37.062"/>
+<way id="1"><nd ref="-3"/><nd ref="7"/><nd ref="8"/><tag k="railway" v="rail"/></way>
+<way id="2"><nd ref="9"/><nd ref="10"/><tag k="railway" v="platform"/><tag k="ref" v="1"/></way>
+<way id="3"><nd ref="11"/><nd ref="12"/><nd ref="13"/><nd ref="14"/><nd ref="11"/><tag k="building" v="yes"/></way>
+<way id="4"><nd ref="-2"/><nd ref="11"/><nd ref="15"/><tag k="highway" v="primary"/></way>
+<way id="5"><nd ref="16"/><nd ref="17"/><nd ref="18"/><nd ref="19"/><nd ref="16"/><tag k="landuse" v="forest"/></way>
 </osm>

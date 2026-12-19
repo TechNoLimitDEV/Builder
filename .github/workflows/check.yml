@@ -1,0 +1,28 @@
+name: Open Rails parser
+on:
+  push:
+    branches: [main]
+    paths: ['*.py', '*.osm', 'CheckRoute.ps1', '.github/workflows/check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  parser:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy
+      - run: python exporter.py demo.osm Demo --start 55 37 --end 55.01 37.11
+      - name: Load demo with official Open Rails 1.6.1 parsers
+        shell: powershell
+        run: |
+          Invoke-WebRequest -UseBasicParsing https://github.com/openrails/openrails/releases/download/1.6.1/Open.Rails.1.6.1.zip -OutFile or.zip
+          if ((Get-FileHash or.zip).Hash -ne '940d912e506cae361c099c210feb9edf6c44b0ebfa4a20da5701c65fe3ae4eac') { throw 'Archive checksum mismatch' }
+          Expand-Archive or.zip -DestinationPath Simulator
+          ./CheckRoute.ps1 -OpenRails Simulator -Content Demo
