@@ -1,0 +1,9 @@
+<osm version="0.6">
+<node id="-1" lat="55" lon="37"/>
+<node id="-2" lat="55.005" lon="37.025"/>
+<node id="-3" lat="55.018" lon="37.04"/>
+<node id="-4" lat="55.018" lon="37.067"/>
+<node id="-5" lat="55.009" lon="37.09"/>
+<node id="-6" lat="55.01" lon="37.11"/>
+<way id="-7"><nd ref="-1"/><nd ref="-2"/><nd ref="-3"/><nd ref="-4"/><nd ref="-5"/><nd ref="-6"/><tag k="railway" v="rail"/></way>
+</osm>
