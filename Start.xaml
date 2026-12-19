@@ -1,0 +1,9 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Title="RailBuilder" Width="540" Height="340" WindowStartupLocation="CenterScreen" Background="#091422" Foreground="#E2EDFF" FontFamily="Segoe UI" ResizeMode="NoResize">
+ <StackPanel Margin="36">
+  <TextBlock Foreground="#54EBC1" Text="TECHNOLIMITDEV     /     PREVIEW  0.1"/>
+  <TextBlock FontSize="38" FontWeight="SemiBold" Margin="0,12" Text="RailBuilder"/>
+  <TextBlock Text="Создайте линию из OSM и проверьте автоблокировку." FontSize="15"/>
+  <Button Name="Launch" Background="#54EBC1" BorderThickness="0" Height="46" Margin="0,28,0,12" FontWeight="Bold" Content="Открыть редактор Qt"/>
+  <Button Name="Docs" Background="Transparent" Foreground="#CEE0FB" BorderThickness="0" Content="Руководство по импорту"/>
+ </StackPanel>
+</Window>
